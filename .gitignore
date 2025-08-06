@@ -1,0 +1,14 @@
+# Entornos y variables sensibles
+.env
+credentials.json
+vision-credentials.json
+token.pickle
+
+# Data sensible
+database/meds.json
+
+# Archivos temporales / build
+__pycache__/
+*.egg-info/
+*.pyc
+
