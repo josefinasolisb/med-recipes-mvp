@@ -85,7 +85,7 @@ async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE):
 async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     user = update.effective_user
     print(f"Message from {user.username or user.id}")
-    await update.message.reply_text("Message received!")
+    await update.message.reply_text("Mensaje recibido!")
 
 if __name__ == "__main__":
     app = ApplicationBuilder().token(BOT_TOKEN).build()
