@@ -19,8 +19,6 @@ cd med-recipes-mvp
 
 ## 📁 File Structure
 graphql
-Copiar
-Editar
 .
 ├── main.py                    # Entry point for Telegram bot
 ├── .env                       # Secrets (not committed)
