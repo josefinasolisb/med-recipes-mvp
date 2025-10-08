@@ -18,24 +18,38 @@ git clone https://github.com/your-username/med-recipes-mvp.git
 cd med-recipes-mvp
 
 ## 📁 File Structure
-graphql
 .
 ├── main.py                    # Entry point for Telegram bot
+
 ├── .env                       # Secrets (not committed)
+
 ├── scripts/                   # Core logic: OCR, GPT, logging, Drive
+
 │   ├── google_client.py       # Google Drive/Sheets logic
+
 │   ├── gpt_client.py          # Sends OCR output to GPT
+
 │   ├── log_receta.py          # Logs image and analysis
+
 │   ├── ocr_utils.py           # OCR and fuzzy matching
+
 ├── database/
 │   └── meds.json              # Store local meds info
+
 ├── credentials.json           # Google API auth (not committed)
+
 ├── vision-credentials.json    # Google Vision API auth (not committed)
+
 ├── credentials.example.json   # Template for Google API credentials
+
 ├── vision-credentials.example.json # Template for Vision API credentials
+
 ├── env.example                # Template for environment variables
+
 ├── requirements.txt           # Python dependencies
+
 ├── .gitignore                 
+
 └── README.md                  
 
 
